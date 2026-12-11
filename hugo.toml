@@ -24,10 +24,10 @@ theme = 'loveit'
   dateFormat = "2006-01-02"
   # website title for Open Graph and Twitter Cards
   # 网站标题, 用于 Open Graph 和 Twitter Cards
-  title = "David Wicks — Websites for churches, non-profits, and small business"
+  title = "David Wicks"
   # website description for RSS, SEO, Open Graph and Twitter Cards
   # 网站描述, 用于 RSS, SEO, Open Graph 和 Twitter Cards
-  description = "I build and look after websites for churches, ministries, non-profits, and local business. Fixed price, live in two weeks, and you can edit it yourself."
+  description = "Pastor and developer. Projects I've built, my resume, and how to reach me."
   # website images for Open Graph and Twitter Cards
   # 网站图片, 用于 Open Graph 和 Twitter Cards
   images = []
@@ -37,7 +37,7 @@ theme = 'loveit'
   [params.author]
     name = "David Wicks"
     email = "dawicks@gmail.com"
-    link = "https://davidwicks.site/about/"
+    link = "https://davidwicks.site/resume/"
 
   # Header config
   # 页面头部导航栏配置
@@ -194,7 +194,7 @@ theme = 'loveit'
       title = "A pastor who ships software."
       # subtitle shown in home page (HTML format is supported)
       # 主页显示的网站副标题 (允许 HTML 格式)
-      subtitle = "Websites for churches, non-profits, and small business."
+      subtitle = "Projects, resume, and a way to reach me."
       # whether to use typeit animation for subtitle
       # 是否为副标题显示打字机动画
       # On, deliberately. Note the trade-off: TypeIt renders the sub-line in
@@ -205,11 +205,11 @@ theme = 'loveit'
       # whether to show social links
       # 是否显示社交账号
       # Social row sat directly under the headline - prime space spent on links
-      # almost nobody clicks. The X link still lives in /about/ if it's wanted.
+      # almost nobody clicks.
       social = false
       # disclaimer (HTML format is supported)
       # 免责声明 (支持 HTML 格式)
-      disclaimer = """Need a website? <a href="/services/">See what that costs</a> or <a href="/contact/">let's talk</a>."""
+      disclaimer = ""
     # Home page posts
     # 主页文章列表
     [params.home.posts]
@@ -665,33 +665,22 @@ theme = 'loveit'
   # series = "series"
 
 [menu]
-
-[[menu.main]]
-  name = "Services"
-  pre = "<i class='fas fa-wrench'></i>"
-  url = "/services/"
-  weight = 1.5
-  [[menu.main]]
-    name = "About"
-    pre = "<i class='fas fa-address-card'></i>"
-    url = "/about/"
-    weight = 1
   [[menu.main]]
     name = "Projects"
     pre = "<i class='fas fa-diagram-project'></i>"
     url = "/projects/"
-    weight = 2
-  # "Writing" removed from the nav: the blog is infrequent and pulled focus
-  # away from web development. The posts still build and still resolve at
-  # /posts/ - old links and search results keep working - they are just no
-  # longer promoted in the navigation.
+    weight = 1
   [[menu.main]]
-    name = "Contact me"
+    name = "Resume"
+    pre = "<i class='fas fa-address-card'></i>"
+    url = "/resume/"
+    weight = 2
+  [[menu.main]]
+    name = "Contact"
     pre = "<i class='fas fa-envelope'></i>"
     url = "/contact/"
-    weight = 4
-  # No "Archives" entry: it listed exactly the same posts as "Writing"
-  # (/posts/). /archives/ now redirects there via an alias on the section.
+    weight = 3
+  # Posts still build at /posts/ but are not linked from the nav.
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

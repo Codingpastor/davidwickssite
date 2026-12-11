@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Live products and client work — AI voice agents, sports intros, ministry sites, and reading tools. Everything here is built and running."
+description: "Things I have built — AI voice agents, sports intros, ministry sites, reading tools, and small projects built for fun."
 date: 2025-03-31T13:00:00Z
 draft: false
 ---
@@ -109,12 +109,3 @@ Small things, built quickly, mostly because I wanted them to exist.
 
 **[Hockey Gear Check](https://hockeygearcheck.com/)** — An online checklist so young players can make sure everything is packed before the next game. Born of necessity, as any hockey parent will understand.
 
----
-
-## Off The Screen
-
-Not everything I build is software. I also repair and fabricate physical things — vintage electronics, furniture, welding, and the occasional hybrid where a workshop problem needs a technical answer. Details on the [repairs and fabrication page](/repairs/).
-
----
-
-Want something like one of these built for your organization? [Let's talk](/contact/).

@@ -1,28 +1,17 @@
 ---
-title: "About"
-description: "Pastor, developer, and builder. A background in molecular biology and counselling, over two decades in ministry, and the software to go with it."
+title: "Resume"
+description: "David Wicks — pastor and developer. A background in molecular biology and counselling, over two decades in ministry, and the software to go with it."
 date: 2024-03-25T00:00:00Z
 draft: false
+aliases:
+  - /about/
 ---
 
-## Who I Am
+I'm a pastor who writes software. Before ministry I trained as a counsellor and worked in molecular biology, and I still repair and fabricate physical things in a workshop.
 
-I'm a pastor who writes software. I build and look after websites for churches, ministries, non-profits, and local businesses — and I've been on your side of the table for over two decades, which is most of why I'm good at it.
-
-**What I do:**
-- **Websites** – Built in two weeks, phone-first, and handed over so your own people can update them
-- **Care and maintenance** – Hosting, security updates, backups and small changes, so the site doesn't rot
-- **Custom builds** – Internal tools, AI voice agents, and automating work that's eating someone's week
-
-Before ministry I trained as a counsellor and worked in molecular biology, and I still repair and fabricate physical things in a workshop. That range isn't the pitch — it's just why unusual problems don't scare me.
-
-I believe the best way to get something working is to throw something out there, refine it, debug, and try again. I love learning, creating new things, and truly believe just about anything that can be dreamed up can be created.
-
-**Interested in working together?** Check out my [services](/services/) or [contact me](/contact/) to discuss your project.
+I believe the best way to get something working is to throw something out there, refine it, debug, and try again. You can see what I've built on the [projects](/projects/) page, or [get in touch](/contact/).
 
 ---
-
-Here's my resume:
 
 ## Professional Experience
 

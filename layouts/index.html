@@ -5,10 +5,9 @@
 
   LoveIt's baseof.html falls back to {{ .Site.Title }} for the title block,
   and the theme's own index.html defines no title block - so the home page
-  would render as just "David Wicks". The SEO-critical page needs the full
-  "David Wicks — Websites for churches..." string, while every other page
-  wants the short site title as its suffix ("Services - David Wicks"), which
-  is why this is done here rather than by lengthening .Site.Title.
+  would always render as .Site.Title. This uses params.title instead, so the
+  home page can carry a longer title while every other page keeps the short
+  site title as its suffix ("Projects - David Wicks").
 
   The content block below is a verbatim copy of
   themes/loveit/layouts/index.html. Hugo replaces the theme's template
