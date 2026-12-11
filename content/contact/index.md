@@ -5,66 +5,37 @@ date: 2025-03-31T11:55:00Z
 draft: false
 ---
 
-Want to get in touch? Send me a message below or email me at **[dawicks@gmail.com](mailto:dawicks@gmail.com)**. I read every message myself.
+If you'd like to reach me, send a note below or email **[dawicks@gmail.com](mailto:dawicks@gmail.com)**.
 
-📍 Zurich, Ontario, Canada
-
----
-
-<form method="post" action="https://forms.un-static.com/forms/50c23501289f089f5a047a6ad15136475019a320" style="width: 100%; max-width: 600px;">
-
-  <!-- Hidden field to identify form source -->
+<form class="contact-form" method="post" action="https://forms.un-static.com/forms/50c23501289f089f5a047a6ad15136475019a320">
   <input type="hidden" name="source" value="davidwicks.site - Contact Page">
 
-  <div class="form-group row" style="margin-bottom: 1.5rem;">
-    <label for="name" class="col-form-label" style="font-weight: 600; margin-bottom: 0.5rem;">Your Name *</label>
-    <div class="col">
-      <input id="name" name="name" placeholder="Enter your name" type="text" required="required" class="form-control" style="width: 100%; padding: 0.75rem; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 1rem;">
-    </div>
-  </div>
+  <label for="name">Name</label>
+  <input id="name" name="name" type="text" required>
 
-  <div class="form-group row" style="margin-bottom: 1.5rem;">
-    <label for="email" class="col-form-label" style="font-weight: 600; margin-bottom: 0.5rem;">Email Address *</label>
-    <div class="col">
-      <input id="email" name="email" placeholder="your.email@example.com" type="email" required="required" class="form-control" style="width: 100%; padding: 0.75rem; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 1rem;">
-    </div>
-  </div>
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" required>
 
-  <div class="form-group" style="margin-bottom: 1.5rem;">
-    <label for="message" style="font-weight: 600; margin-bottom: 0.5rem; display: block;">Message *</label>
-    <textarea id="message" name="message" rows="8" required="required" class="form-control" placeholder="What's on your mind?" style="width: 100%; padding: 0.75rem; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 1rem; font-family: inherit; resize: vertical;"></textarea>
-  </div>
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="6" required></textarea>
 
-  <div class="form-group row">
-    <div class="col">
-      <button name="submit" type="submit" class="btn" style="background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); color: white; border: none; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; font-size: 1.1rem; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 6px rgba(37, 99, 235, 0.3); width: 100%;">Send Message</button>
-    </div>
-  </div>
-
+  <button name="submit" type="submit">Send</button>
 </form>
 
 <style>
-.form-control:focus {
-  outline: none;
-  border-color: #2563eb;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+.contact-form { max-width: 600px; margin-top: 1.5rem; }
+.contact-form label { display: block; font-weight: 600; margin: 1rem 0 0.35rem; }
+.contact-form input,
+.contact-form textarea {
+  width: 100%; box-sizing: border-box; padding: 0.6rem;
+  border: 1px solid #ccc; border-radius: 6px;
+  font: inherit; color: inherit; background: transparent;
 }
-
-.btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 12px rgba(37, 99, 235, 0.4);
+.contact-form textarea { resize: vertical; }
+.contact-form button {
+  margin-top: 1.25rem; padding: 0.6rem 1.5rem;
+  border: none; border-radius: 6px; background: #2563eb; color: #fff;
+  font: inherit; font-weight: 600; cursor: pointer;
 }
-
-.btn:active {
-  transform: translateY(0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .btn, .form-control {
-    transition: none;
-  }
-  .btn:hover {
-    transform: none;
-  }
-}
+.contact-form button:hover { background: #1e40af; }
 </style>
